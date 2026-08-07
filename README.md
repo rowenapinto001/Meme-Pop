@@ -5,13 +5,66 @@
 [![Tech Stack](https://img.shields.io/badge/Tech-TypeScript%20%2B%20CSS-3178c6.svg)](#tech-stack)
 [![Status](https://img.shields.io/badge/Status-v0.1.0-f06292.svg)](https://github.com/rowenapinto001/Meme-Pop/releases/tag/v0.1.0)
 
+
+<!-- media:start -->
+
+<p align="center">
+  <img src="docs/media/logo.png" width="96" alt="MemePop logo">
+</p>
+
+<h3 align="center">Focus timers that are actually fun.</h3>
+
+<p align="center">
+  <a href="assets/demo/memepop-demo.mp4">
+    <img src="docs/media/demo-thumbnail.webp" width="640" alt="Watch the MemePop demo">
+  </a>
+  <br>
+  <a href="assets/demo/memepop-demo.mp4"><b>Watch the demo</b></a>
+</p>
+
+## Screenshots
+
+![A focus timer you will actually keep.](docs/media/1-companion.webp)
+
+<sub>A focus timer you will actually keep.</sub>
+
+<details>
+<summary><b>See 4 more</b></summary>
+
+### Settings
+
+![Your timings, not someone else’s.](docs/media/2-settings.webp)
+
+<sub>Your timings, not someone else’s.</sub>
+
+### Modes
+
+![Eleven moods, not one timer.](docs/media/3-modes.webp)
+
+<sub>Eleven moods, not one timer.</sub>
+
+### Moment
+
+![Turn it into something shareable.](docs/media/4-moment.webp)
+
+<sub>Turn it into something shareable.</sub>
+
+### Local
+
+![Nothing leaves your browser.](docs/media/5-local.webp)
+
+<sub>Nothing leaves your browser.</sub>
+
+</details>
+
+<sub>Every screenshot is captured from the real extension running in Chrome, not
+mocked up, so they cannot drift from what the product actually does. Regenerate
+them with the tooling in the store-publishing workspace.</sub>
+
+<!-- media:end -->
+
 MemePop is a cute, privacy-friendly Chrome extension that brings animated meme reactions, focus nudges, break reminders, streaks, and Meme Coins directly into your browser. It runs locally with no backend, no login, and no data collection.
 
-## Demo
-
-[![Watch the MemePop demo video](assets/demo/memepop-thumbnail.png)](assets/demo/memepop-demo.mp4)
-
-[Watch the demo video](assets/demo/memepop-demo.mp4)
 
 ## What it does
 
