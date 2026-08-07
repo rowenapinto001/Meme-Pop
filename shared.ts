@@ -199,19 +199,19 @@ namespace MemePop {
   export const DEFAULT_CHARACTER_THEME: CharacterTheme = "studying";
 
   export const THEME_CHARACTER_ASSETS: Record<CharacterTheme, string> = {
-    focus: "assets/character/memepop-focus.png",
-    break: "assets/character/memepop-break.png",
-    motivation: "assets/character/memepop-motivation.png",
-    procrastination: "assets/character/memepop-procrastination.png",
-    lateNight: "assets/character/memepop-late-night.png",
-    social: "assets/character/memepop-social.png",
-    deadline: "assets/character/memepop-deadline.png",
-    movement: "assets/character/memepop-movement.png",
-    studying: "assets/character/memepop-study.png",
-    gaming: "assets/character/memepop-gaming.png",
-    office: "assets/character/memepop-office.png",
-    coding: "assets/character/memepop-coding.png",
-    hydration: "assets/character/memepop-hydration.png"
+    focus: "assets/character/memepop-focus.webp",
+    break: "assets/character/memepop-break.webp",
+    motivation: "assets/character/memepop-motivation.webp",
+    procrastination: "assets/character/memepop-procrastination.webp",
+    lateNight: "assets/character/memepop-late-night.webp",
+    social: "assets/character/memepop-social.webp",
+    deadline: "assets/character/memepop-deadline.webp",
+    movement: "assets/character/memepop-movement.webp",
+    studying: "assets/character/memepop-study.webp",
+    gaming: "assets/character/memepop-gaming.webp",
+    office: "assets/character/memepop-office.webp",
+    coding: "assets/character/memepop-coding.webp",
+    hydration: "assets/character/memepop-hydration.webp"
   };
 
   export const ACCESSORIES: Accessory[] = [

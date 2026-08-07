@@ -35,7 +35,7 @@
   ],
   "web_accessible_resources": [
     {
-      "resources": ["assets/character/*.png", "assets/decor/*.svg", "assets/party/*"],
+      "resources": ["assets/character/*.webp", "assets/decor/*.svg", "assets/party/*"],
       "matches": ["<all_urls>"]
     }
   ]
