@@ -117,6 +117,11 @@ Then load it in Chrome:
 - It does not use a backend, login system, analytics, or tracking.
 - The extension is designed as a playful companion, not a strict productivity blocker.
 
+## Privacy
+
+No accounts, no analytics, and nothing about you is collected.
+Full policy: <https://privacy.signalizeai.org/meme-pop>
+
 ## License
 
 MIT
