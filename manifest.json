@@ -3,7 +3,8 @@
   "name": "MemePop",
   "version": "1.0.0",
   "description": "A cute browser companion with meme reactions, focus mode, coins, streaks, and Meme Moments.",
-  "permissions": ["storage", "activeTab", "tabs", "notifications", "alarms", "sidePanel"],
+  "minimum_chrome_version": "114",
+  "permissions": ["storage", "activeTab", "notifications", "alarms", "sidePanel"],
   "action": {
     "default_title": "MemePop",
     "default_icon": {

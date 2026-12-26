@@ -225,6 +225,8 @@ chrome.alarms.onAlarm.addListener((alarm: { name: string }) => {
     return;
   }
 
+  let completed = false;
+
   void MemePop.updateState((state) => {
     if (!state.focus.active) {
       return;
@@ -233,7 +235,12 @@ chrome.alarms.onAlarm.addListener((alarm: { name: string }) => {
     state.focus.active = false;
     state.focus.endsAt = 0;
     state.wallet.coins += 10;
+    completed = true;
   }).then(() => {
+    if (!completed) {
+      return;
+    }
+
     const message = MemePop.FOCUS_DONE_MESSAGES[Math.floor(Math.random() * MemePop.FOCUS_DONE_MESSAGES.length)];
     createNotification("MemePop focus complete", "Nice work. You earned 10 Meme Coins.");
     sendToActiveTab({ type: "MEMEPOP_FOCUS_DONE", message });

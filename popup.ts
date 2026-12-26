@@ -574,13 +574,21 @@ async function unlockAccessory(accessory: MemePop.Accessory): Promise<void> {
     return;
   }
 
+  let unlocked = false;
+
   state = await MemePop.updateState((nextState) => {
     if (!nextState.unlockedAccessories.includes(accessory.id) && nextState.wallet.coins >= accessory.price) {
       nextState.wallet.coins -= accessory.price;
       nextState.unlockedAccessories.push(accessory.id);
       nextState.settings.accessory = accessory.id;
+      unlocked = true;
     }
   });
+  if (!unlocked) {
+    setStatus("Could not unlock accessory.");
+    render();
+    return;
+  }
   playUiTone();
   setStatus(`${accessory.name} unlocked.`);
   render();
@@ -775,8 +783,13 @@ async function completeDeadline(deadlineId: string): Promise<void> {
     nextState.wallet.coins += MemePop.COMPLETION_COIN_REWARD;
   });
 
+  if (!completedTitle) {
+    render();
+    return;
+  }
+
   playUiTone();
-  setStatus(`${completedTitle || "Deadline"} complete. +${MemePop.COMPLETION_COIN_REWARD} Meme Coins.`);
+  setStatus(`${completedTitle} complete. +${MemePop.COMPLETION_COIN_REWARD} Meme Coins.`);
   showMessageInActiveTab("Focus session complete. Tiny victory achieved.");
   render();
 }
