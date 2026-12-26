@@ -108,7 +108,7 @@ Then load it in Chrome:
 1. Open `chrome://extensions`.
 2. Enable Developer mode.
 3. Click Load unpacked.
-4. Select `/home/rowena001/Meme-Pop`.
+4. Select the repository root.
 5. Open a normal webpage and click Show MemePop Now.
 
 ## Notes
