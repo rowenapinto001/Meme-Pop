@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Chrome MV3](https://img.shields.io/badge/Chrome-MV3-ffcf33.svg)](manifest.json)
 [![Tech Stack](https://img.shields.io/badge/Tech-TypeScript%20%2B%20CSS-3178c6.svg)](#tech-stack)
-[![Status](https://img.shields.io/badge/Status-v0.1.0-f06292.svg)](https://github.com/rowenapinto001/Meme-Pop/releases/tag/v0.1.0)
+[![Status](https://img.shields.io/badge/Status-v1.0.0-f06292.svg)](CHANGELOG.md)
 
 
 <!-- media:start -->
@@ -39,9 +39,9 @@
 
 ### Modes
 
-![Eleven moods, not one timer.](docs/media/3-modes.webp)
+![Thirteen moods, not one timer.](docs/media/3-modes.webp)
 
-<sub>Eleven moods, not one timer.</sub>
+<sub>Thirteen moods (plus Random, Chill, Believe, and Party styles), not one timer.</sub>
 
 ### Moment
 
@@ -81,7 +81,7 @@ I wanted to make productivity feel less cold and more fun. MemePop turns small r
 - Side panel dashboard with settings, coins, streaks, and mode controls
 - Centered MemePop popup with character art, speech bubble, timer, and controls
 - Multi-mode timing with custom durations per mode
-- Focus Mode, Deadline Mode, Break Time, Hydration, Studying, Gaming, Office, Coding, Chill, Believe, and Party styles
+- Focus Mode, Break Time, Motivation, Procrastination, Late-Night, Social Media, Deadline Mode, Exercise / Movement Break, Hydration, Studying, Gaming, Office, and Coding modes, plus Chill, Believe, and Party styles
 - Party Mode with gradient background, disco ball, balloons, and confetti
 - Chill Mode beach scene and Believe Mode motivational sunrise scene
 - Local settings stored with `chrome.storage.local`
